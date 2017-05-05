@@ -15,12 +15,12 @@
 # Features
 - [[Mock loading|mock-loading]]
 - [[Basic mock files|mock-files]]
-- [[@default token|default-token]]
+- [[@default token|@default-token]]
 - [[Mock-not-found response|404-page]]
 - [[Invalid-mock-content response|500-page]]
 - [[Authorization request header|authorization-header]]
-- [[@script folder|script-token]]
-- [[@data folder|data-token]]
+- [[@script folder|@script-token]]
+- [[@data folder|@data-token]]
 
 # Let's play with the example APIs
 - [[Simple Library API|library-api]]
